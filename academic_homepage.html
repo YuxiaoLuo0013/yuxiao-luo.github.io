@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuxiao Luo | Academic Homepage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%);
+            min-height: 100vh;
+            color: #1a1a2e;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0 auto 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: white;
+            font-weight: 700;
+            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+        }
+        .name {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+        }
+        .title {
+            font-size: 1.1rem;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 24px;
+        }
+        .stat {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+        }
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .section-title .icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+        }
+        .interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .tag {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            color: #667eea;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid #667eea30;
+        }
+        .paper {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 20px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .paper:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .paper:first-of-type {
+            padding-top: 0;
+        }
+        .citation-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .paper-content {
+            flex: 1;
+        }
+        .paper-title {
+            font-weight: 600;
+            color: #1a1a2e;
+            margin-bottom: 6px;
+            font-size: 1rem;
+        }
+        .paper-meta {
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+        .paper-meta .venue {
+            color: #667eea;
+            font-weight: 500;
+        }
+        .contact-links {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 20px;
+            background: #f5f7fa;
+            color: #1a1a2e;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        .contact-link:hover {
+            background: #667eea;
+            color: white;
+        }
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #94a3b8;
+            font-size: 0.85rem;
+        }
+        @media (max-width: 600px) {
+            .stats {
+                gap: 24px;
+            }
+            .stat-number {
+                font-size: 1.5rem;
+            }
+            .name {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="avatar">YL</div>
+            <h1 class="name">Yuxiao Luo</h1>
+            <p class="title">Researcher in Human Mobility & Time Series Analysis</p>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">~85</div>
+                    <div class="stat-label">Citations</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">12+</div>
+                    <div class="stat-label">Papers</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Conferences</div>
+                </div>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2 class="section-title">
+                <span class="icon">🎯</span>
+                Research Interests
+            </h2>
+            <div class="interests">
+                <span class="tag">Human Mobility Modeling</span>
+                <span class="tag">Trajectory Analysis</span>
+                <span class="tag">Time Series Forecasting</span>
+                <span class="tag">Urban Computing</span>
+                <span class="tag">Deep Learning</span>
+                <span class="tag">Video Understanding</span>
+                <span class="tag">Knowledge Distillation</span>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">
+                <span class="icon">📚</span>
+                Selected Publications
+            </h2>
+            <div class="paper">
+                <span class="citation-badge">35 citations</span>
+                <div class="paper-content">
+                    <div class="paper-title">TFDNet: Time–Frequency enhanced Decomposed Network for long-term time series forecasting</div>
+                    <div class="paper-meta">
+                        <span class="venue">Pattern Recognition</span> · 2025
+                    </div>
+                </div>
+            </div>
+            <div class="paper">
+                <span class="citation-badge">18 citations</span>
+                <div class="paper-content">
+                    <div class="paper-title">Deciphering human mobility: Inferring semantics of trajectories with large language models</div>
+                    <div class="paper-meta">
+                        <span class="venue">IEEE MDM</span> · 2024
+                    </div>
+                </div>
+            </div>
+            <div class="paper">
+                <span class="citation-badge">8 citations</span>
+                <div class="paper-content">
+                    <div class="paper-title">VRAgent-R1: Boosting Video Recommendation with MLLM-based Agents via Reinforcement Learning</div>
+                    <div class="paper-meta">
+                        <span class="venue">AAAI</span> · 2026
+                    </div>
+                </div>
+            </div>
+            <div class="paper">
+                <span class="citation-badge">8 citations</span>
+                <div class="paper-content">
+                    <div class="paper-title">H-MBA: Hierarchical MamBa Adaptation for Multi-Modal Video Understanding in Autonomous Driving</div>
+                    <div class="paper-meta">
+                        <span class="venue">AAAI</span> · 2025
+                    </div>
+                </div>
+            </div>
+            <div class="paper">
+                <span class="citation-badge">6 citations</span>
+                <div class="paper-content">
+                    <div class="paper-title">ShiftKD: Benchmarking knowledge distillation under distribution shift</div>
+                    <div class="paper-meta">
+                        <span class="venue">Neural Networks</span> · 2025
+                    </div>
+                </div>
+            </div>
+            <div class="paper">
+                <span class="citation-badge">3 citations</span>
+                <div class="paper-content">
+                    <div class="paper-title">Urban-EPR: a universal model for simulating individual human mobility within intra-urban areas</div>
+                    <div class="paper-meta">
+                        <span class="venue">IJGIS</span> · 2025
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">
+                <span class="icon">📧</span>
+                Contact
+            </h2>
+            <div class="contact-links">
+                <a href="https://scholar.google.com/citations?user=QOdV0fgAAAAJ&hl=en" target="_blank" class="contact-link">
+                    📊 Google Scholar
+                </a>
+                <a href="mailto:your.email@example.com" class="contact-link">
+                    ✉️ Email
+                </a>
+                <a href="#" class="contact-link">
+                    💼 LinkedIn
+                </a>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Last updated: February 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
